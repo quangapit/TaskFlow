@@ -3,6 +3,7 @@
 TaskFlow là một ứng dụng quản lý dự án và công việc dạng SaaS, gồm landing page, xác thực, dashboard, Kanban kéo thả, lịch deadline, thông báo realtime và trang quản trị. Toàn bộ dữ liệu được lưu trong PostgreSQL 
 
 ![Stack](https://img.shields.io/badge/Next.js-16-black) ![React](https://img.shields.io/badge/React-19-149eca) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791) ![Socket.io](https://img.shields.io/badge/Socket.io-4-010101) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8)
+![License](https://img.shields.io/badge/License-mit-lightgrey)
 
 ---
 
